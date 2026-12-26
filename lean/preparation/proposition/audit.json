@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At height two the operation gives b to the power b. Height zero is only a recursion seed.",
+      "clause": "tower",
+      "conclusion": "A height successor adds one outer exponentiation with the chosen base.",
+      "definitions": "At zero height it is one, and the rank-three recursion gives ordinary exponentiation.",
+      "dependencies": "The pinned Hyperoperation declaration and its rank-three theorem supply the recursion.",
+      "hypotheses": "Each positive tower uses a natural base at least two and a natural height at least two.",
+      "nonvacuity": "Base two at height three gives sixteen, in agreement with the original example.",
+      "quantifiers": "The rank-four operation is used for both choices of base and height.",
+      "scope_and_credit": "The operation is the tetration explicitly named by Ripà on line three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The diagonal pair two and two is legal and gives the smallest listed term eight.",
+      "clause": "swap",
+      "conclusion": "The sum is invariant under exchanging the two inputs, as required by the definition.",
+      "definitions": "The second occurrence of hyperoperation exchanges its base and height.",
+      "dependencies": "Ordinary natural addition combines the two natural powers exactly.",
+      "hypotheses": "The two coordinates are each at least two and may coincide.",
+      "nonvacuity": "For inputs two and three the two values are sixteen and twenty-seven.",
+      "quantifiers": "Both summands are evaluated at the same pair of natural inputs.",
+      "scope_and_credit": "This is the symmetric special case of the unrestricted pair sum, stated on line three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equal input pair is allowed, while any pair containing one is excluded.",
+      "clause": "domain",
+      "conclusion": "Every represented value and only a represented value satisfies the membership predicate.",
+      "definitions": "The witness predicate is a pair of lower bounds followed by equality of the sum to n.",
+      "dependencies": "The domain requires only the usual natural order and equality, with no overflow semantics.",
+      "hypotheses": "Each inequality excludes zero and one, so all permitted integers are covered by naturals.",
+      "nonvacuity": "The pair two and two meets both inequalities and witnesses membership of eight.",
+      "quantifiers": "Membership existentially quantifies over both natural input coordinates.",
+      "scope_and_credit": "Line three specifies integers greater than one without a distinctness condition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The swapped witness gives the same value and contributes no additional term.",
+      "clause": "value",
+      "conclusion": "The expression refers to the exact natural value whose length and rank are checked.",
+      "definitions": "It denotes the symmetric sum evaluated at base-height arguments two and five.",
+      "dependencies": "The result uses the defined rank-four operation and exact natural addition.",
+      "hypotheses": "Both arguments satisfy the same lower bounds as the rest of the sequence.",
+      "nonvacuity": "The two towers are exactly two to the 65536 and five to the fifth.",
+      "quantifiers": "The local name t fixes the indicated pair throughout the remaining conjunction.",
+      "scope_and_credit": "The pair two and five is supplied by the comment on line five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two to height three is sixteen and the next height is 65536.",
+      "clause": "expanded",
+      "conclusion": "Both calculations preserve the original integer exactly.",
+      "definitions": "The expanded value is two raised to 65536 followed by addition of 3125.",
+      "dependencies": "Mathlib's rank-three operation is ordinary natural exponentiation.",
+      "hypotheses": "The exponent is the height-four tower of two, while five to height two is 3125.",
+      "nonvacuity": "Repeated exponentiation recovers the same expression as the independent integer check.",
+      "quantifiers": "The equality concerns a fixed integer and has no approximation parameter.",
+      "scope_and_credit": "The expansion follows directly from Ripà's line-five pair and the definition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at the lower power is allowed and the next power is correctly excluded.",
+      "clause": "length",
+      "conclusion": "Both inequalities assert the exact digit count rather than a rounded logarithm.",
+      "definitions": "A positive integer has 19729 decimal digits between these consecutive powers of ten.",
+      "dependencies": "The computation compares two exact natural powers of ten with the exact sum.",
+      "hypotheses": "The lower comparison is weak and the upper comparison is strict.",
+      "nonvacuity": "The independent integer comparison checks the bounds directly for the represented value.",
+      "quantifiers": "The bounds concern the single positive value formed by the two specified towers.",
+      "scope_and_credit": "The digit count is stated on line five and was verified without a decimal conversion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The strict bound excludes the value under review from the earlier set.",
+      "clause": "rank",
+      "conclusion": "There are exactly four earlier terms and the fifth value itself is represented.",
+      "definitions": "The set contains exactly the represented values strictly less than the fifth witness.",
+      "dependencies": "The exact test reduces the candidate inputs using monotonicity and then checks ten pairs.",
+      "hypotheses": "Its cardinality counts distinct terms, without counting representations twice.",
+      "nonvacuity": "The verified earlier set is the four values of the fixed data line.",
+      "quantifiers": "The finite set is characterized by a universal biconditional over all natural values.",
+      "scope_and_credit": "The use of a fifth term follows the indexing offset and the claim on line five.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "367421da900760ea2bd24bbff5a51db896e7a070d19015093bc45749fbffb119",
+  "repository": "lean4human/L4H-20261226-023210-E41A-RipaFifthSwappedTowerSum",
+  "reviewer_operation": "site-review-63H4pvBQb1ZsPuUT3Ryd0MCwZ7h1x-RTxGoyp5R_a2k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source defines symmetric tetration sums on pairs of integers above one. The clauses verify that domain and operation and account for every quantifier and condition of the stated result. The two towers expand to two to the 65536 and 3125. Comparing the integer sum with the exact powers of ten verifies 19729 digits. Exhaustion of ten unordered pairs under the monotone bounds gives exactly four distinct values below the sum.",
+  "source_digest": "7a364e3c07d563a4e3a1d43a21070147b4927cf40bddc42ad329e781fdbc6cac",
+  "target_id": "proposition"
+}
