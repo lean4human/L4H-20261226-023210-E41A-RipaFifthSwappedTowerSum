@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "dc4bef3407a3fdd5b24f01e677404a464190e0be18685413ee9f35720e93f29e",
-      "source": {
-        "revision": "a2a9e63839a2c14951d1563d4b73e440ea0f4039",
-        "path": "README.md",
-        "sha256": "7a364e3c07d563a4e3a1d43a21070147b4927cf40bddc42ad329e781fdbc6cac",
-        "authors": [
-          "Marco Ripà"
-        ],
-        "locator": "Marco Ripà, OEIS A398339, revision twenty three, lines three through five, value and decimal length of the fifth term.",
-        "prior_credit": "Marco Ripà identified the next pair of inputs and reported the decimal length in a comment on the sequence."
-      },
       "reading": {
         "en": {
           "statement": "The fifth distinct sum of the form $T(x,y)+T(y,x)$ is $T(2,5)+T(5,2)=2^{65536}+3125$. Its decimal expansion has $19729$ digits.",
@@ -35,7 +23,43 @@
           "title": "底数与高度互换的幂塔和的第五个值及位数",
           "value": "这一项同时确定了该数在序列中的位置和十进制位数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The lower decimal bound is inclusive and the upper bound is strict. Only values strictly below the displayed sum contribute to its rank.",
+        "correspondence": {
+          "conclusion": "The given sum has the stated value, falls between the two indicated powers of ten and has four distinct predecessors.",
+          "correspondence": "The pair itself is allowed. The finite set contains precisely the smaller representable values. Cardinality four places this sum fifth even if a value has several witnesses.",
+          "definitions": "Integer inputs at least two. A tower starts at one at height zero. Rank four of the hyperoperation applies ordinary exponentiation once per level. Sum a tower and the tower obtained by interchanging the two inputs.",
+          "hypotheses": "For integers $b\\ge2$ put $T(b,0)=1$ and $T(b,h+1)=b^{T(b,h)}$ for $h\\ge0$. For integers $x,y\\ge2$ let $S(x,y)=T(x,y)+T(y,x)$. List the distinct values of $S$ in increasing order starting at index $1$. The two inputs may coincide.",
+          "reviewer": "site-review-63H4pvBQb1ZsPuUT3Ryd0MCwZ7h1x-RTxGoyp5R_a2k",
+          "scope": "The lower decimal bound is inclusive and the upper bound is strict. Only values strictly below the displayed sum contribute to its rank.",
+          "source_statement": "The fifth distinct sum of the form $T(x,y)+T(y,x)$ is $T(2,5)+T(5,2)=2^{65536}+3125$. Its decimal expansion has $19729$ digits."
+        },
+        "dependencies": "Rank four hyperoperation, natural powers, addition, order, finite sets and natural primality.",
+        "domains": "Integer inputs at least two. A tower starts at one at height zero. Rank four of the hyperoperation applies ordinary exponentiation once per level. Sum a tower and the tower obtained by interchanging the two inputs.",
+        "evidence": {
+          "audit_sha256": "adddfa08f8f39c8c4fb349f281444d3c30dca9966b6e7c15bccc9e1ad827b4a8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "367421da900760ea2bd24bbff5a51db896e7a070d19015093bc45749fbffb119"
+        },
+        "nonvacuity": "Two and two give eight. Two and three give sixteen plus twenty seven. Both are allowed pairs in the same image.",
+        "preparer": "site-publication-a2a9e63839a2c14951d1563d4b73e440ea0f4039",
+        "reviewer": "site-review-63H4pvBQb1ZsPuUT3Ryd0MCwZ7h1x-RTxGoyp5R_a2k",
+        "source_sha256": "7a364e3c07d563a4e3a1d43a21070147b4927cf40bddc42ad329e781fdbc6cac",
+        "target_digest": "dc4bef3407a3fdd5b24f01e677404a464190e0be18685413ee9f35720e93f29e"
+      },
+      "source": {
+        "authors": [
+          "Marco Ripà"
+        ],
+        "locator": "Marco Ripà, OEIS A398339, revision twenty three, lines three through five, value and decimal length of the fifth term.",
+        "path": "README.md",
+        "prior_credit": "Marco Ripà identified the next pair of inputs and reported the decimal length in a comment on the sequence.",
+        "revision": "a2a9e63839a2c14951d1563d4b73e440ea0f4039",
+        "sha256": "7a364e3c07d563a4e3a1d43a21070147b4927cf40bddc42ad329e781fdbc6cac"
+      },
+      "state": "ready",
+      "target_digest": "dc4bef3407a3fdd5b24f01e677404a464190e0be18685413ee9f35720e93f29e"
     }
   }
 }
