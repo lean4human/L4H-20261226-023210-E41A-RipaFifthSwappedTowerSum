@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-023210-E41A-RipaFifthSwappedTowerSum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "dc4bef3407a3fdd5b24f01e677404a464190e0be18685413ee9f35720e93f29e",
+      "source": {
+        "revision": "a2a9e63839a2c14951d1563d4b73e440ea0f4039",
+        "path": "README.md",
+        "sha256": "7a364e3c07d563a4e3a1d43a21070147b4927cf40bddc42ad329e781fdbc6cac",
+        "authors": [
+          "Marco Ripà"
+        ],
+        "locator": "Marco Ripà, OEIS A398339, revision twenty three, lines three through five, value and decimal length of the fifth term.",
+        "prior_credit": "Marco Ripà identified the next pair of inputs and reported the decimal length in a comment on the sequence."
+      },
+      "reading": {
+        "en": {
+          "statement": "The fifth distinct sum of the form $T(x,y)+T(y,x)$ is $T(2,5)+T(5,2)=2^{65536}+3125$. Its decimal expansion has $19729$ digits.",
+          "title": "The fifth distinct sum of interchanged power towers and its digit count",
+          "value": "The claim fixes the next position as well as the size of its value in decimal notation."
+        },
+        "zh": {
+          "statement": "形如 $T(x,y)+T(y,x)$ 的和从小到大去重排列后，第五项是 $T(2,5)+T(5,2)=2^{65536}+3125$，它的十进制表示有 $19729$ 位。",
+          "title": "底数与高度互换的幂塔和的第五个值及位数",
+          "value": "这一项同时确定了该数在序列中的位置和十进制位数。"
+        }
+      }
+    }
+  }
 }
